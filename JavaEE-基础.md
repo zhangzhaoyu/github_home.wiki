@@ -12,3 +12,4 @@
    * HttpServletResponse.encodeURL() 重写URL，添加session id 信息。
 
 ## Servlet 进阶
+ * 对单个Servlet 实例进行进行配置需要@Override 无参的init()方法，而不是init(ServletConfig config) 方法。 
