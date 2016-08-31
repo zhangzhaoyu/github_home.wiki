@@ -13,3 +13,4 @@
 
 ## Servlet 进阶
  * 对单个Servlet 实例进行进行配置需要@Override 无参的init()方法，而不是init(ServletConfig config) 方法。 
+ * Cookie 的值设为0，表明浏览器立刻删除Cookie。如果设为负值，表明关闭浏览器的时候删除。
